@@ -1,0 +1,73 @@
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#container{
+    max-width: 500px;
+    margin: auto;
+    background-color: beige;
+    border-radius: 20px;
+    
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    overflow: hidden;
+    height: 80px;
+    text-align: right;
+    border: none;
+    background-color: hsl(60, 15%, 83%);
+    border-radius: 10px;
+    color: black;
+}    
+
+
+#buttoncontainer{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+button{
+    width: 100%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    border: none;
+    background-color: #505050;
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #707070;
+}
+
+button.active{
+    background-color: #909090;
+}
+
+.operatorbuts{
+    background-color: rgb(238, 191, 38);
+}
+
+.operatorbuts:hover{
+    background-color: rgb(212, 183, 88);
+}
+
+.operatorbuts.active{
+    background-color: rgb(228, 187, 52);;
+}
+
+.wide {
+  grid-column: span 3;
+  aspect-ratio: auto;   /* remove square behavior */
+  height: 70px;         /* normal rectangle */
+  border-radius: 35px;  /* pill shape */
+}
